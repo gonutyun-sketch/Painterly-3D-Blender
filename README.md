@@ -8,7 +8,7 @@ The goal is to transform everyday objects into expressive, illustration-inspired
 
 ## Projects
 
-### 01 — Morning Blue
+### 01 — Morning Blue · Ceramic Mug
 
 <p align="center">
   <img src="01-MorningBlue/Reference_Frame_001.png" alt="Morning Blue — painterly ceramic mug and shader breakdown" width="340">
@@ -28,13 +28,11 @@ A stylized ceramic mug combining crisp contours, UV-based brushwork, and painter
 | Animation showcase | [MP4 preview](01-MorningBlue/MorningBlue_V3.mp4) |
 | Technical references | [Shader screenshots](01-MorningBlue/Screenshots/) |
 
-### 02 — Strawberry Jam
+### 02 — Strawberry Jam · Glass Jar
 
-**Status: In Development**
+A 15-second product film showcasing painterly glass, viscous jam motion and a cinematic camera orbit. Rendered at native 4K and 60 fps in Blender EEVEE.
 
-An interactive painterly glass jar exploring stylized transparency, viscous material behavior, and responsive 3D interactions.
-
-Development focus: painterly glass, stylized reflections and refraction, viscous simulation, interactive object manipulation, and cinematic 4K rendering. Project files are not yet published in this repository.
+[Project overview and files](02-StrawberryJam/)
 
 ## Areas of Exploration
 
