@@ -1,4 +1,4 @@
-# Water Shield · Unity URP 이식
+# Arcane Shield · Unity URP 이식
 
 Unity 6 URP를 대상으로 작성한 시작용 소스다. Unity에서 컴파일, 플레이 모드, 기기 성능을 검증하지 않았다. 기존 프로젝트에 합치기 전에 빈 URP 씬에서 테스트한다.
 
