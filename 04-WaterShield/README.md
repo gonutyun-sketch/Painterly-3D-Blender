@@ -10,9 +10,9 @@
 
 The shield holds its footprint while the upper surface dents, scatters red energy and rebounds. The final image combines a Blender mesh, a custom GPU renderer and camera-facing particles. AI assisted with scripting, iteration and documentation.
 
-## Free download & intended reuse
+## Free game assets & license
 
-Everyone can download the project files free of charge. The creator's intended release policy is to let developers use original Arcane Shield assets in personal and commercial games, edit them, and share them under attribution-friendly terms. Formal reuse permissions are pending any necessary approvals and third-party rights checks; this notice is not itself an effective license grant. See the [licensing plan](LICENSING_PROPOSAL.md) for details.
+The game meshes, textures, shaders and listed source files are free for personal and commercial game use, modification and free redistribution with attribution. Standalone paid resale of the assets is prohibited. See [Arcane Shield Asset License v1.0](LICENSE.md) for the exact covered files and conditions. The Blender scene, font-derived presentation atlas, previews and PDF guides remain available to download but are excluded from the reuse grant pending separate review.
 
 ## Start here
 
@@ -44,4 +44,4 @@ Look in `Output` for p757.png through p877.png at the selected frames. Set the e
 
 The first pair creates a 360 × 640 proof. The second creates 900 native 4K frames and silent exports. Allow several GB of free space. Rename Output/Frames before changing the look because existing 4K frames are reused. Running Source/build.py regenerates the blend and FBX files, so use a separate working copy.
 
-Unity runtime behavior and performance remain untested. The game folder omits the presentation floor and camera. It contains starting materials and code for porting the effect, with no ready-made prefab. Videos and audio are excluded. See the [Arcane Shield licensing status](LICENSING_PROPOSAL.md) before reuse.
+Unity runtime behavior and performance remain untested. The game folder omits the presentation floor and camera. It contains starting materials and code for porting the effect, with no ready-made prefab. Videos and audio are excluded. See the [Arcane Shield Asset License](LICENSE.md) before reuse.
