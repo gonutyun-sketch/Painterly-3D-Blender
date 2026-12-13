@@ -1,4 +1,4 @@
-# Water Shield 제작 가이드
+# Arcane Shield 제작 가이드
 
 [프로젝트](README.md) · [영문 그림 가이드](WaterShield_Guide.pdf) · [Unity 연결](Unity_KO.md)
 
