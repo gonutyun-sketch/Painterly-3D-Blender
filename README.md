@@ -60,6 +60,16 @@ Trace a hit from first contact to recovery. Edit the bend of the dome in Blender
 
 [Blender guide](04-ArcaneShield/Guide_EN.md) · [Unity guide](04-ArcaneShield/Unity_EN.md) · [English PDF guide](04-ArcaneShield/WaterShield_Guide.pdf) · [한국어 가이드](04-ArcaneShield/Guide_KO.md) · [Blender project](04-ArcaneShield/WaterShield.blend) · [Game assets](04-ArcaneShield/Game/) · [Project files](04-ArcaneShield/)
 
+### 05 — Reality Fracture · Stylized Game VFX 002
+
+<p align="center">
+  <img src="05-RealityFracture/Preview.jpg" alt="Reality Fracture — mesh breakdown and shaded effect" width="340">
+</p>
+
+Eighteen interlocking pieces split apart and snap back together. Explore the Blender rig, GPU shading and experimental Unity 6 URP port. Unity runtime behavior remains unverified.
+
+[Project files](05-RealityFracture/) · [English guide](05-RealityFracture/Guide_EN.md) · [한국어 가이드](05-RealityFracture/Guide_KO.md) · [Blender scene](05-RealityFracture/RealityFracture.blend) · [Unity package](05-RealityFracture/Unity/RealityFracture.unitypackage)
+
 ## Areas of Exploration
 
 | Area | Focus |
@@ -99,6 +109,8 @@ Geometry Nodes and interactive simulation are additional areas of exploration.
 AI assists with Blender scripting, shader development, artwork refinement, and technical documentation alongside artistic direction, visual evaluation, and iterative refinement.
 
 ## License
+
+**Reality Fracture:** the [asset license](05-RealityFracture/LICENSE.md) permits commercial use of the listed game assets and source code with attribution. The Blender scene and preview are excluded.
 
 **Arcane Shield:** the listed game assets and source code are available free for personal and commercial use under the [Arcane Shield Asset License v1.0](04-ArcaneShield/LICENSE.md). Attribution is required; standalone paid asset resale is not permitted. Files outside the license's explicit scope remain free to download but are not licensed for reuse by this notice.
 

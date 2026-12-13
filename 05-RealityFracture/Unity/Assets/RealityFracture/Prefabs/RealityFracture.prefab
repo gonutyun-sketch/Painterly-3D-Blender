@@ -1,0 +1,45 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &1000
+GameObject:
+  m_ObjectHideFlags: 0
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1001}
+  - component: {fileID: 1002}
+  - component: {fileID: 1004}
+  m_Layer: 0
+  m_Name: RealityFracture
+  m_TagString: Untagged
+  m_IsActive: 1
+--- !u!4 &1001
+Transform:
+  m_GameObject: {fileID: 1000}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 6, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 0}
+--- !u!114 &1002
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 1000}
+  m_Enabled: 1
+  m_Script: {fileID: 11500000, guid: 50a2c5c272a3b9dd2b588496202ccca6, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  demo: 0
+  partition: {fileID: 4900000, guid: c6fd2a9a412afc2dffd94f5c51827893, type: 3}
+  crack: {fileID: 2100000, guid: 3a75bdb4bca2a9fc4a4a9b65286fdd56, type: 2}
+  core: {fileID: 2100000, guid: 8f40a099a697a621eea2c64fac313e78, type: 2}
+  warp: {fileID: 2100000, guid: c153e0c55938828dc1d048177ab65bf7, type: 2}
+--- !u!114 &1004
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 1000}
+  m_Enabled: 1
+  m_Script: {fileID: 11500000, guid: 91df5f1d73f50e8063d97833265490f6, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  shardMaterial: {fileID: 2100000, guid: 7121ee7a58803d0eb2d19f3eabdeefc5, type: 2}
