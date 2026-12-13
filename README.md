@@ -54,6 +54,14 @@ Trace a hit from first contact to recovery. Edit the bend of the dome in Blender
 
 [Blender guide](04-ArcaneShield/Guide_EN.md) · [Unity guide](04-ArcaneShield/Unity_EN.md) · [English PDF guide](04-ArcaneShield/WaterShield_Guide.pdf) · [한국어 가이드](04-ArcaneShield/Guide_KO.md) · [Blender project](04-ArcaneShield/WaterShield.blend) · [Game assets](04-ArcaneShield/Game/) · [Project files](04-ArcaneShield/)
 
+### 05 — Reality Fracture V2 · Stylized Game VFX 002
+
+<img src="05-RealityFracture-V2/Screenshots/481.jpg" width="460" alt="Mesh construction and a deep navy spatial tear with refracting polygon fragments">
+
+Two uneven banks part to reveal a layered void. The Blender workshop covers the displaced grid, drifting facets and camera parallax. The separate Unity URP version still needs Editor testing.
+
+[Project](05-RealityFracture-V2/) · [English](05-RealityFracture-V2/Guide_EN.md) · [한국어](05-RealityFracture-V2/Guide_KO.md) · [PDF](05-RealityFracture-V2/RealityFracture_V2_Guide.pdf) · [Unity package](05-RealityFracture-V2/Unity/RealityFracture_V2.unitypackage) · [Unity setup](05-RealityFracture-V2/Unity_EN.md) · [Unity 설치](05-RealityFracture-V2/Unity_KO.md)
+
 ### 05 — Reality Fracture · Stylized Game VFX 002
 
 <img src="05-RealityFracture/Screenshots/481.jpg" width="500" alt="An open spatial fracture in mesh view and violet energy shading">
@@ -101,6 +109,8 @@ Geometry Nodes and interactive simulation are additional areas of exploration.
 AI assists with Blender scripting, shader development, artwork refinement, and technical documentation alongside artistic direction, visual evaluation, and iterative refinement.
 
 ## License
+
+The [Reality Fracture V2 Asset License](05-RealityFracture-V2/LICENSE.md) permits commercial game use with credit and free redistribution of the listed assets. Paid standalone resale is prohibited.
 
 The [Reality Fracture Asset License v1.0](05-RealityFracture/LICENSE.md) permits credited commercial game use and free redistribution of the listed materials. Paid standalone asset resale is prohibited.
 

@@ -1,0 +1,12 @@
+{
+  "crack": "RealityFracture.mat",
+  "core": "VoidCore.mat",
+  "energy": "FractureEnergy.mat",
+  "warp": "SpatialDistortion.mat",
+  "particles": "VoidMotes.mat",
+  "shardMaterial": "FractureShard.mat",
+  "shardModel": "FractureShard.fbx",
+  "fractureModel": "RealityFracture.fbx",
+  "distortionModel": "DistortionMesh.fbx",
+  "ribbonModel": "EnergyRibbon.fbx"
+}
