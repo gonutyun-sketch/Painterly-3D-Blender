@@ -21,4 +21,4 @@ AI assisted with Blender scripting, artwork refinement, and preparation of the g
 
 ## License
 
-No license has been selected for this package. Public access does not by itself grant permission to reuse or redistribute the files.
+**Free Blender assets · Personal and commercial use with attribution.** The creator's original mug model, painterly materials and animation in the three listed Blender scenes are covered by the [Morning Blue Asset License v1.0](LICENSE.md). Standalone paid resale is prohibited. Packed resources have not been independently inspected; the license excludes third-party or unverified content. The PDF, rendered video and reference images remain downloadable but are not covered. These are native Blender assets, not a tested Unity package.

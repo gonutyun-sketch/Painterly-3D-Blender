@@ -14,6 +14,8 @@ The goal is to transform everyday objects into expressive, illustration-inspired
   <img src="01-MorningBlue/Reference_Frame_001.png" alt="Morning Blue — painterly ceramic mug and shader breakdown" width="340">
 </p>
 
+**Free Blender assets · Personal and commercial use with attribution.** [License and scope](01-MorningBlue/LICENSE.md).
+
 A stylized ceramic mug combining crisp contours, UV-based brushwork, and painterly lighting in a six-second turntable animation.
 
 **Technical features:** EEVEE · NPR shading · color ramps · inverted hull outlines · anisotropic Kuwahara compositing.
@@ -32,6 +34,8 @@ A stylized ceramic mug combining crisp contours, UV-based brushwork, and painter
 
 <img src="02-StrawberryJam/Preview.jpg" width="300" alt="Strawberry Jam in a tilted glass jar">
 
+**Free Blender asset · Personal and commercial use with attribution.** [Editable Blender scene](02-StrawberryJam/StrawberryJam_Cinematic.blend) · [License and scope](02-StrawberryJam/LICENSE.md).
+
 See how brush marks shape the red colour bands and why the fruit moves a little later than the jar.
 
 [English PDF guide](02-StrawberryJam/StrawberryJam_Guide.pdf) · [Project files](02-StrawberryJam/)
@@ -39,6 +43,8 @@ See how brush marks shape the red colour bands and why the fruit moves a little 
 ### 03 — Candlelight · Viewport Showcase
 
 <img src="03-Candlelight/Preview.jpg" width="300" alt="Candlelight with Blender-style floor grid">
+
+**Free Blender asset release planned · Workshop available now.** The editable scene is not yet in the repository. [License and release status](03-Candlelight/LICENSE.md).
 
 Follow a moving flame from its shape keys to the highlights on amber glass, then build the perspective grid beneath it.
 
@@ -116,7 +122,9 @@ The [Reality Fracture Asset License v1.0](05-RealityFracture/LICENSE.md) permits
 
 **Arcane Shield:** the listed game assets and source code are available free for personal and commercial use under the [Arcane Shield Asset License v1.0](04-ArcaneShield/LICENSE.md). Attribution is required; standalone paid asset resale is not permitted. Files outside the license's explicit scope remain free to download but are not licensed for reuse by this notice.
 
-Other projects retain their existing terms: public access does not by itself grant permission to reuse or redistribute their files.
+**Painterly Blender assets:** [Morning Blue](01-MorningBlue/LICENSE.md) and [Strawberry Jam](02-StrawberryJam/LICENSE.md) permit personal and commercial use, modification, and free redistribution of the creator's listed original contributions with attribution; standalone paid resale is prohibited. [Candlelight](03-Candlelight/LICENSE.md) has the same planned terms, but no editable asset file is currently uploaded. These native Blender assets are not tested Unity packages. Packed resources have not been independently inspected, and third-party or unverified content, PDF guides, preview images and rendered videos are excluded from these three asset licenses.
+
+Other unlicensed files retain their existing terms: public access does not by itself grant permission to reuse or redistribute them.
 
 ---
 
