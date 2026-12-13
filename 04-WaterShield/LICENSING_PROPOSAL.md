@@ -1,6 +1,6 @@
 # Arcane Shield — proposed licensing policy
 
-**DRAFT FOR OWNER REVIEW — NOT A LICENSE GRANT.** This proposal does not change the current repository terms or authorize reuse. It becomes effective only after the rights holder has approved the scope, obtained any required consent, completed a rights review, and published the applicable license notices.
+**FREE DOWNLOAD — REUSE LICENSE PENDING.** The creator has expressed the intention to share Arcane Shield freely with other developers, including personal and commercial game use. This proposal does not yet grant a reuse or redistribution license. Activation requires any legally necessary consent, a rights review, and publication of applicable license notices.
 
 ## Proposed scope
 
@@ -22,6 +22,10 @@ https://github.com/gonutyun-sketch/Painterly-3D-Blender/tree/main/04-WaterShield
 
 For licensed artwork, include the applicable license link and indicate changes when required.
 
+## Preliminary rights review
+
+The map-generation scripts use procedural image generation; `Source/maps.py` also renders text using Windows Segoe UI font files into `Source/Type.png`. This does not establish redistribution rights for all generated images or embedded material. The font-related atlas, packed Blender resources and PDF contents have not been fully cleared. Third-party rights and dependencies remain subject to their own terms.
+
 ## Before activation
 
 - Confirm authority to license the original contributions, including AI-assisted material; do not assert exclusive copyright where it is uncertain.
@@ -37,4 +41,4 @@ For licensed artwork, include the applicable license link and indicate changes w
 - CC BY 4.0: https://creativecommons.org/licenses/by/4.0/
 - CC BY 4.0 legal code: https://creativecommons.org/licenses/by/4.0/legalcode.en
 
-Until activation, the existing repository licensing notice remains unchanged.
+Until activation, the files remain free to download; formal reuse and redistribution permissions are pending.
