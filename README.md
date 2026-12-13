@@ -44,9 +44,9 @@ Follow a moving flame from its shape keys to the highlights on amber glass, then
 
 [English PDF guide](03-Candlelight/Candlelight_Guide.pdf) · [Project notes](03-Candlelight/)
 
-### 04 — Water Shield · Stylized Game VFX 001
+### 04 — Arcane Shield · Stylized Game VFX 001
 
-<img src="04-WaterShield/Preview.jpg" width="420" alt="A wave of hexagonal cells spreads across the Water Shield">
+<img src="04-WaterShield/Preview.jpg" width="420" alt="A wave of hexagonal cells spreads across the Arcane Shield">
 
 Trace a hit from first contact to recovery. Edit the bend of the dome in Blender, then explore the mesh, texture masks and Unity URP port.
 
