@@ -1,6 +1,6 @@
 # Arcane Shield
 
-**Naming note:** This project is now titled Arcane Shield to match the showcase video. Existing `WaterShield` file names, shader identifiers, and folder paths are retained for compatibility with the original assets and guides.
+**Naming note:** This project is now titled Arcane Shield to match the showcase video. Existing `WaterShield` file names and shader identifiers are retained for compatibility with the original assets and guides.
 
 **Stylized Game VFX 001** · Blender 5.2.2 · GPU shaders · Unity URP study
 

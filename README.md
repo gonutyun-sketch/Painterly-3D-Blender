@@ -46,13 +46,13 @@ Follow a moving flame from its shape keys to the highlights on amber glass, then
 
 ### 04 — Arcane Shield · Stylized Game VFX 001
 
-<img src="04-WaterShield/Preview.jpg" width="420" alt="A wave of hexagonal cells spreads across the Arcane Shield">
+<img src="04-ArcaneShield/Preview.jpg" width="420" alt="A wave of hexagonal cells spreads across the Arcane Shield">
 
-**Free game assets · Personal and commercial use with attribution.** See the [Arcane Shield Asset License](04-WaterShield/LICENSE.md) for covered files and terms.
+**Free game assets · Personal and commercial use with attribution.** See the [Arcane Shield Asset License](04-ArcaneShield/LICENSE.md) for covered files and terms.
 
 Trace a hit from first contact to recovery. Edit the bend of the dome in Blender, then explore the mesh, texture masks and Unity URP port.
 
-[Blender guide](04-WaterShield/Guide_EN.md) · [Unity guide](04-WaterShield/Unity_EN.md) · [English PDF guide](04-WaterShield/WaterShield_Guide.pdf) · [한국어 가이드](04-WaterShield/Guide_KO.md) · [Blender project](04-WaterShield/WaterShield.blend) · [Game assets](04-WaterShield/Game/) · [Project files](04-WaterShield/)
+[Blender guide](04-ArcaneShield/Guide_EN.md) · [Unity guide](04-ArcaneShield/Unity_EN.md) · [English PDF guide](04-ArcaneShield/WaterShield_Guide.pdf) · [한국어 가이드](04-ArcaneShield/Guide_KO.md) · [Blender project](04-ArcaneShield/WaterShield.blend) · [Game assets](04-ArcaneShield/Game/) · [Project files](04-ArcaneShield/)
 
 ## Areas of Exploration
 
@@ -94,7 +94,7 @@ AI assists with Blender scripting, shader development, artwork refinement, and t
 
 ## License
 
-**Arcane Shield:** the listed game assets and source code are available free for personal and commercial use under the [Arcane Shield Asset License v1.0](04-WaterShield/LICENSE.md). Attribution is required; standalone paid asset resale is not permitted. Files outside the license's explicit scope remain free to download but are not licensed for reuse by this notice.
+**Arcane Shield:** the listed game assets and source code are available free for personal and commercial use under the [Arcane Shield Asset License v1.0](04-ArcaneShield/LICENSE.md). Attribution is required; standalone paid asset resale is not permitted. Files outside the license's explicit scope remain free to download but are not licensed for reuse by this notice.
 
 Other projects retain their existing terms: public access does not by itself grant permission to reuse or redistribute their files.
 

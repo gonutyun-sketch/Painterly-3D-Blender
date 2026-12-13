@@ -8,7 +8,7 @@ In this exercise you will render six moments of a collision, slow the painted cu
 
 ## 1. Open the scene
 
-Download the repository with **Code → Download ZIP**. Extract it and keep the `04-WaterShield` folder together. Open [WaterShield.blend](WaterShield.blend) in Blender 5.2.2. Press **Numpad 0** for the camera view, or choose **View → Cameras → Active Camera**.
+Download the repository with **Code → Download ZIP**. Extract it and keep the `04-ArcaneShield` folder together. Open [WaterShield.blend](WaterShield.blend) in Blender 5.2.2. Press **Numpad 0** for the camera view, or choose **View → Cameras → Active Camera**.
 
 | Object | What to inspect |
 |---|---|
@@ -21,7 +21,7 @@ Download the repository with **Code → Download ZIP**. Extract it and keep the 
 
 ## 2. Render six stills
 
-On Windows, open the extracted `04-WaterShield` folder in File Explorer. Type `powershell` in the address bar and press Enter. Adjust the first line if Blender is installed elsewhere.
+On Windows, open the extracted `04-ArcaneShield` folder in File Explorer. Type `powershell` in the address bar and press Enter. Adjust the first line if Blender is installed elsewhere.
 
 ~~~powershell
 $b = "C:/Program Files/Blender Foundation/Blender 5.2/blender.exe"

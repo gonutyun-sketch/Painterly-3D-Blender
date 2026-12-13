@@ -4,7 +4,7 @@
 
 ## 1. 첫 장면 확인
 
-저장소의 **Code → Download ZIP**을 누르고 압축을 푼다. 04-WaterShield 폴더 안의 WaterShield.blend를 Blender 5.2.2에서 연다. 숫자패드 0으로 카메라 시점을 전환한다. 타임라인에서 781프레임을 선택한다. 기본 화면에서는 단순화된 재질과 카메라 구도를 확인할 수 있다.
+저장소의 **Code → Download ZIP**을 누르고 압축을 푼다. 04-ArcaneShield 폴더 안의 WaterShield.blend를 Blender 5.2.2에서 연다. 숫자패드 0으로 카메라 시점을 전환한다. 타임라인에서 781프레임을 선택한다. 기본 화면에서는 단순화된 재질과 카메라 구도를 확인할 수 있다.
 
 | 오브젝트 | 역할 |
 |---|---|
@@ -15,7 +15,7 @@
 
 ## 2. 충돌 장면 렌더
 
-F12는 EEVEE 미리보기를 렌더한다. 영상의 충돌과 분할 화면은 Blender GPU에서 별도로 계산한다. 탐색기에서 04-WaterShield 폴더를 열고 주소창에 powershell을 입력한다. 아래 명령에서 Blender 설치 경로를 확인한다.
+F12는 EEVEE 미리보기를 렌더한다. 영상의 충돌과 분할 화면은 Blender GPU에서 별도로 계산한다. 탐색기에서 04-ArcaneShield 폴더를 열고 주소창에 powershell을 입력한다. 아래 명령에서 Blender 설치 경로를 확인한다.
 
 ~~~powershell
 $b = "C:/Program Files/Blender Foundation/Blender 5.2/blender.exe"
