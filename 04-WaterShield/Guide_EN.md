@@ -1,4 +1,4 @@
-# Water Shield · Blender workshop
+# Arcane Shield · Blender workshop
 
 [Illustrated PDF](WaterShield_Guide.pdf) · [Unity URP guide](Unity_EN.md) · [한국어](Guide_KO.md)
 
