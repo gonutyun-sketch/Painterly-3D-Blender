@@ -30,9 +30,19 @@ A stylized ceramic mug combining crisp contours, UV-based brushwork, and painter
 
 ### 02 — Strawberry Jam · Glass Jar
 
-A 15-second product film showcasing painterly glass, viscous jam motion and a cinematic camera orbit. Rendered at native 4K and 60 fps in Blender EEVEE.
+<img src="02-StrawberryJam/Preview.jpg" width="300" alt="Strawberry Jam in a tilted glass jar">
 
-[Project overview and files](02-StrawberryJam/)
+See how brush marks shape the red colour bands and why the fruit moves a little later than the jar.
+
+[English PDF guide](02-StrawberryJam/StrawberryJam_Guide.pdf) · [Project files](02-StrawberryJam/)
+
+### 03 — Candlelight · Viewport Showcase
+
+<img src="03-Candlelight/Preview.jpg" width="300" alt="Candlelight with Blender-style floor grid">
+
+Follow a moving flame from its shape keys to the highlights on amber glass, then build the perspective grid beneath it.
+
+[English PDF guide](03-Candlelight/Candlelight_Guide.pdf) · [Project notes](03-Candlelight/)
 
 ## Areas of Exploration
 
