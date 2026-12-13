@@ -48,6 +48,8 @@ Follow a moving flame from its shape keys to the highlights on amber glass, then
 
 <img src="04-WaterShield/Preview.jpg" width="420" alt="A wave of hexagonal cells spreads across the Arcane Shield">
 
+**Free project download · Blender and Unity resources.**
+
 Trace a hit from first contact to recovery. Edit the bend of the dome in Blender, then explore the mesh, texture masks and Unity URP port.
 
 [Blender guide](04-WaterShield/Guide_EN.md) · [Unity guide](04-WaterShield/Unity_EN.md) · [English PDF guide](04-WaterShield/WaterShield_Guide.pdf) · [한국어 가이드](04-WaterShield/Guide_KO.md) · [Blender project](04-WaterShield/WaterShield.blend) · [Game assets](04-WaterShield/Game/) · [Project files](04-WaterShield/)
@@ -92,7 +94,9 @@ AI assists with Blender scripting, shader development, artwork refinement, and t
 
 ## License
 
-A reuse and redistribution license has not yet been established. Public access does not by itself grant permission to reuse or redistribute the project files.
+**Arcane Shield:** project files are available to download free of charge. The creator intends to allow free personal and commercial game use, modification, and sharing of original materials. The [licensing plan and current status](04-WaterShield/LICENSING_PROPOSAL.md) explain the remaining approval and rights checks before that reuse license takes effect.
+
+Other projects retain their existing terms: public access does not by itself grant permission to reuse or redistribute their files.
 
 ---
 
