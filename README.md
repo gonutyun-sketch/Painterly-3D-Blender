@@ -44,7 +44,7 @@ See how brush marks shape the red colour bands and why the fruit moves a little 
 
 <img src="03-Candlelight/Preview.jpg" width="300" alt="Candlelight with Blender-style floor grid">
 
-**Free Blender asset release planned · Workshop available now.** The editable scene is not yet in the repository. [License and release status](03-Candlelight/LICENSE.md).
+**Free Blender asset · Personal and commercial use with attribution.** [Editable Blender scene](03-Candlelight/Candlelight_Viewport_Showcase.blend) · [License and scope](03-Candlelight/LICENSE.md).
 
 Follow a moving flame from its shape keys to the highlights on amber glass, then build the perspective grid beneath it.
 
@@ -122,7 +122,7 @@ The [Reality Fracture Asset License v1.0](05-RealityFracture/LICENSE.md) permits
 
 **Arcane Shield:** the listed game assets and source code are available free for personal and commercial use under the [Arcane Shield Asset License v1.0](04-ArcaneShield/LICENSE.md). Attribution is required; standalone paid asset resale is not permitted. Files outside the license's explicit scope remain free to download but are not licensed for reuse by this notice.
 
-**Painterly Blender assets:** [Morning Blue](01-MorningBlue/LICENSE.md) and [Strawberry Jam](02-StrawberryJam/LICENSE.md) permit personal and commercial use, modification, and free redistribution of the creator's listed original contributions with attribution; standalone paid resale is prohibited. [Candlelight](03-Candlelight/LICENSE.md) has the same planned terms, but no editable asset file is currently uploaded. These native Blender assets are not tested Unity packages. Packed resources have not been independently inspected, and third-party or unverified content, PDF guides, preview images and rendered videos are excluded from these three asset licenses.
+**Painterly Blender assets:** [Morning Blue](01-MorningBlue/LICENSE.md), [Strawberry Jam](02-StrawberryJam/LICENSE.md), and [Candlelight](03-Candlelight/LICENSE.md) permit personal and commercial use, modification, and free redistribution of the creator's listed original contributions with attribution; standalone paid resale is prohibited. These native Blender assets are not tested Unity packages. Packed resources have not been independently inspected, and third-party or unverified content, PDF guides, preview images and rendered videos are excluded from these three asset licenses.
 
 Other unlicensed files retain their existing terms: public access does not by itself grant permission to reuse or redistribute them.
 

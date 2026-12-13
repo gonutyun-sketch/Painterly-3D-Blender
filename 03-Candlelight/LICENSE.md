@@ -6,9 +6,11 @@ The creator of Candlelight (Painterly 3D / gonutyun-sketch) grants the permissio
 
 ## 1. Covered materials
 
-The intended covered materials are the creator's original candle model, original flame and glass material/node setups, and original animation, once their asset files are uploaded and explicitly listed in this section. No editable asset file is currently present in this directory. Accordingly, no downloadable model or Blender scene is presently covered. The existing PDF workshop and preview image remain downloadable but are not covered by this asset license. Do not treat this notice as a grant of rights over unlisted or future files.
+This license covers the creator's original candle geometry, original wax, glass and flame materials and shader-node setups, original procedural artwork, lighting, shape keys and animation contributions in:
 
-Only the creator's own contributions are licensed. Embedded or linked third-party assets, fonts, images, textures, dependencies, and materials of uncertain provenance are excluded. Packed resources have not been independently inspected. A recipient must clear any excluded resources before using or redistributing a complete scene that contains them. No rights are granted over other files, including PDF guides, previews, screenshots, or rendered videos, by this notice.
+- `Candlelight_Viewport_Showcase.blend`
+
+Only the creator's own contributions are licensed. Embedded or linked third-party assets, fonts, images, textures, dependencies, and materials of uncertain provenance are excluded. Packed resources have not been independently inspected. Recipients must clear excluded resources before using or redistributing a complete scene containing them. PDF guides, preview images, rendered videos and other unlisted files are not covered by this notice.
 
 ## 2. Permissions
 

@@ -10,6 +10,10 @@ The guide traces the glass material, the animated light source, the six flame sh
 
 AI assisted with scripting, production and documentation.
 
+## Download the editable Blender asset
+
+- [Candlelight_Viewport_Showcase.blend](Candlelight_Viewport_Showcase.blend) — editable viewport showcase scene matching the workshop.
+
 ## License
 
-**Free Blender asset release planned.** The [Candlelight Asset License v1.0](LICENSE.md) records the same intended commercial-use terms as the other Painterly 3D assets. Currently this directory contains the PDF workshop and preview only; the editable candle model, materials and animation have not been uploaded. The license will cover those original asset files once they are uploaded and explicitly listed. The existing PDF and preview are not included in the asset license. No Unity package is provided.
+**Free Blender asset · Personal and commercial use with attribution.** The creator's original candle model, materials, flame shape keys and animation in the listed Blender scene are covered by the [Candlelight Asset License v1.0](LICENSE.md). Modification and free redistribution are permitted; standalone paid resale is prohibited. Packed resources have not been independently inspected; third-party or unverified content is excluded. The PDF and preview are not covered. This is a native Blender scene, not a tested Unity package.
