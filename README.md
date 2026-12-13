@@ -44,6 +44,14 @@ Follow a moving flame from its shape keys to the highlights on amber glass, then
 
 [English PDF guide](03-Candlelight/Candlelight_Guide.pdf) · [Project notes](03-Candlelight/)
 
+### 04 — Water Shield · Stylized Game VFX 001
+
+<img src="04-WaterShield/Preview.jpg" width="420" alt="A wave of hexagonal cells spreads across the Water Shield">
+
+Trace a hit from first contact to recovery. Edit the bend of the dome in Blender, then explore the mesh, texture masks and Unity URP port.
+
+[English PDF guide](04-WaterShield/WaterShield_Guide.pdf) · [한국어 가이드](04-WaterShield/Guide_KO.md) · [Blender project](04-WaterShield/WaterShield.blend) · [Game assets](04-WaterShield/Game/) · [Project files](04-WaterShield/)
+
 ## Areas of Exploration
 
 | Area | Focus |
