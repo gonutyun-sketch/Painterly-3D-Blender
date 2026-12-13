@@ -1,4 +1,4 @@
-# Water Shield · Unity URP setup
+# Arcane Shield · Unity URP setup
 
 [Blender workshop](Guide_EN.md) · [Game files](Game/) · [한국어](Unity_KO.md)
 
