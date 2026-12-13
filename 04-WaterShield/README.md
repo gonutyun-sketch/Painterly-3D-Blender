@@ -10,6 +10,10 @@
 
 The shield holds its footprint while the upper surface dents, scatters red energy and rebounds. The final image combines a Blender mesh, a custom GPU renderer and camera-facing particles. AI assisted with scripting, iteration and documentation.
 
+## Free download & intended reuse
+
+Everyone can download the project files free of charge. The creator's intended release policy is to let developers use original Arcane Shield assets in personal and commercial games, edit them, and share them under attribution-friendly terms. Formal reuse permissions are pending any necessary approvals and third-party rights checks; this notice is not itself an effective license grant. See the [licensing plan](LICENSING_PROPOSAL.md) for details.
+
 ## Start here
 
 Download the repository with **Code → Download ZIP**, extract it, and keep this folder together. Open [WaterShield.blend](WaterShield.blend) to edit the mesh and camera. EEVEE shows a lightweight preview. For the finished effect, open PowerShell in this folder and render a few stills first.
@@ -40,4 +44,4 @@ Look in `Output` for p757.png through p877.png at the selected frames. Set the e
 
 The first pair creates a 360 × 640 proof. The second creates 900 native 4K frames and silent exports. Allow several GB of free space. Rename Output/Frames before changing the look because existing 4K frames are reused. Running Source/build.py regenerates the blend and FBX files, so use a separate working copy.
 
-Unity runtime behavior and performance remain untested. The game folder omits the presentation floor and camera. It contains starting materials and code for porting the effect, with no ready-made prefab. Videos and audio are excluded. See the [repository terms](../README.md#license) before reuse.
+Unity runtime behavior and performance remain untested. The game folder omits the presentation floor and camera. It contains starting materials and code for porting the effect, with no ready-made prefab. Videos and audio are excluded. See the [Arcane Shield licensing status](LICENSING_PROPOSAL.md) before reuse.
