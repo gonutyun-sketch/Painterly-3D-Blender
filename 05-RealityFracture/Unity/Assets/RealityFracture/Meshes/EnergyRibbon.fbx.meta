@@ -1,0 +1,11 @@
+fileFormatVersion: 2
+guid: b7479cd22f8e37f01145cbf2dd44b35b
+ModelImporter:
+  externalObjects: {}
+  serializedVersion: 22200
+  materials:
+    materialImportMode: 0
+  meshes:
+    globalScale: 1
+    useFileUnits: 1
+    useFileScale: 1

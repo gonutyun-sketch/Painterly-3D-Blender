@@ -54,6 +54,14 @@ Trace a hit from first contact to recovery. Edit the bend of the dome in Blender
 
 [Blender guide](04-ArcaneShield/Guide_EN.md) · [Unity guide](04-ArcaneShield/Unity_EN.md) · [English PDF guide](04-ArcaneShield/WaterShield_Guide.pdf) · [한국어 가이드](04-ArcaneShield/Guide_KO.md) · [Blender project](04-ArcaneShield/WaterShield.blend) · [Game assets](04-ArcaneShield/Game/) · [Project files](04-ArcaneShield/)
 
+### 05 — Reality Fracture · Stylized Game VFX 002
+
+<img src="05-RealityFracture/Screenshots/481.jpg" width="500" alt="An open spatial fracture in mesh view and violet energy shading">
+
+A warped grid tears apart to reveal a dark core. Follow the mesh, refracted facets and flowing energy from Blender to a separate Unity 6 URP implementation. Unity Editor testing is pending.
+
+[Project](05-RealityFracture/) · [English](05-RealityFracture/Guide_EN.md) · [한국어](05-RealityFracture/Guide_KO.md) · [PDF workshop](05-RealityFracture/RealityFracture_Guide.pdf) · [Unity package](05-RealityFracture/Unity/RealityFracture.unitypackage) · [Unity setup](05-RealityFracture/Unity_EN.md) · [Unity 설치](05-RealityFracture/Unity_KO.md)
+
 ## Areas of Exploration
 
 | Area | Focus |
@@ -93,6 +101,8 @@ Geometry Nodes and interactive simulation are additional areas of exploration.
 AI assists with Blender scripting, shader development, artwork refinement, and technical documentation alongside artistic direction, visual evaluation, and iterative refinement.
 
 ## License
+
+The [Reality Fracture Asset License v1.0](05-RealityFracture/LICENSE.md) permits credited commercial game use and free redistribution of the listed materials. Paid standalone asset resale is prohibited.
 
 **Arcane Shield:** the listed game assets and source code are available free for personal and commercial use under the [Arcane Shield Asset License v1.0](04-ArcaneShield/LICENSE.md). Attribution is required; standalone paid asset resale is not permitted. Files outside the license's explicit scope remain free to download but are not licensed for reuse by this notice.
 

@@ -1,0 +1,12 @@
+{
+  "frames": 900,
+  "dimensions": [
+    2160,
+    3840
+  ],
+  "peak_change": 10.539652777777778,
+  "peak_frame": 241,
+  "hold_min": 0.2152777777777778,
+  "first_last_delta": 0.0,
+  "fixed_title_change": 5
+}
