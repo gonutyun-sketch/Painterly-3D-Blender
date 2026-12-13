@@ -4,7 +4,7 @@
 
 <img src="Preview.jpg" width="540" alt="Crimson energy spreading over the hexagonal surface of a blue barrier">
 
-[Illustrated guide (English PDF)](WaterShield_Guide.pdf) · [한국어 제작 가이드](Guide_KO.md) · [Unity 연결 가이드](Unity_KO.md)
+[Blender workshop](Guide_EN.md) · [Unity URP guide](Unity_EN.md) · [Illustrated guide (English PDF)](WaterShield_Guide.pdf) · [한국어 제작 가이드](Guide_KO.md) · [Unity 연결 가이드](Unity_KO.md)
 
 The shield holds its footprint while the upper surface dents, scatters red energy and rebounds. The final image combines a Blender mesh, a custom GPU renderer and camera-facing particles. AI assisted with scripting, iteration and documentation.
 
@@ -25,7 +25,7 @@ Look in `Output` for p757.png through p877.png at the selected frames. Set the e
 | [Game/Shield.fbx](Game/Shield.fbx) | Dome with UV0, 3,008 triangles |
 | [Game/Crimson.fbx](Game/Crimson.fbx) | Two-triangle card for the incoming energy |
 | [Game](Game/) | Nine PNG maps, two URP shaders, HLSL functions and C# driver |
-| [Unity_KO.md](Unity_KO.md) | Scene setup and porting limits |
+| [Unity setup](Unity_EN.md) · [한국어](Unity_KO.md) | Scene setup and porting limits |
 
 ## Render locally
 

@@ -50,7 +50,7 @@ Follow a moving flame from its shape keys to the highlights on amber glass, then
 
 Trace a hit from first contact to recovery. Edit the bend of the dome in Blender, then explore the mesh, texture masks and Unity URP port.
 
-[English PDF guide](04-WaterShield/WaterShield_Guide.pdf) · [한국어 가이드](04-WaterShield/Guide_KO.md) · [Blender project](04-WaterShield/WaterShield.blend) · [Game assets](04-WaterShield/Game/) · [Project files](04-WaterShield/)
+[Blender guide](04-WaterShield/Guide_EN.md) · [Unity guide](04-WaterShield/Unity_EN.md) · [English PDF guide](04-WaterShield/WaterShield_Guide.pdf) · [한국어 가이드](04-WaterShield/Guide_KO.md) · [Blender project](04-WaterShield/WaterShield.blend) · [Game assets](04-WaterShield/Game/) · [Project files](04-WaterShield/)
 
 ## Areas of Exploration
 
