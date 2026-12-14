@@ -50,25 +50,12 @@ Follow a moving flame from its shape keys to the highlights on amber glass, then
 
 [English PDF guide](03-Candlelight/Candlelight_Guide.pdf) · [Project notes](03-Candlelight/)
 
-### 04 — Arcane Shield · Stylized Game VFX 001
+## Game VFX — separate repository
 
-<img src="04-ArcaneShield/Preview.jpg" width="420" alt="A wave of hexagonal cells spreads across the Arcane Shield">
+Arcane Shield and Reality Fracture have moved to [Stylized-Game-VFX](https://github.com/gonutyun-sketch/Stylized-Game-VFX). See each project's license for the exact scope and reuse terms.
 
-**Free game assets · Personal and commercial use with attribution.** See the [Arcane Shield Asset License](04-ArcaneShield/LICENSE.md) for covered files and terms.
-
-Trace a hit from first contact to recovery. Edit the bend of the dome in Blender, then explore the mesh, texture masks and Unity URP port.
-
-[Blender guide](04-ArcaneShield/Guide_EN.md) · [Unity guide](04-ArcaneShield/Unity_EN.md) · [English PDF guide](04-ArcaneShield/WaterShield_Guide.pdf) · [한국어 가이드](04-ArcaneShield/Guide_KO.md) · [Blender project](04-ArcaneShield/WaterShield.blend) · [Game assets](04-ArcaneShield/Game/) · [Project files](04-ArcaneShield/)
-
-### 05 — Reality Fracture · Stylized Game VFX 002
-
-<p align="center">
-  <img src="05-RealityFracture/Preview.jpg" alt="Reality Fracture — mesh breakdown and shaded effect" width="340">
-</p>
-
-Eighteen interlocking pieces split apart and snap back together. Explore the Blender rig, GPU shading and experimental Unity 6 URP port. Unity runtime behavior remains unverified.
-
-[Project files](05-RealityFracture/) · [English guide](05-RealityFracture/Guide_EN.md) · [한국어 가이드](05-RealityFracture/Guide_KO.md) · [Blender scene](05-RealityFracture/RealityFracture.blend) · [Unity package](05-RealityFracture/Unity/RealityFracture.unitypackage)
+- [Arcane Shield](https://github.com/gonutyun-sketch/Stylized-Game-VFX/tree/main/01-ArcaneShield)
+- [Reality Fracture](https://github.com/gonutyun-sketch/Stylized-Game-VFX/tree/main/02-RealityFracture)
 
 ## Areas of Exploration
 
@@ -110,9 +97,7 @@ AI assists with Blender scripting, shader development, artwork refinement, and t
 
 ## License
 
-**Reality Fracture:** the [asset license](05-RealityFracture/LICENSE.md) permits commercial use of the listed game assets and source code with attribution. The Blender scene and preview are excluded.
-
-**Arcane Shield:** the listed game assets and source code are available free for personal and commercial use under the [Arcane Shield Asset License v1.0](04-ArcaneShield/LICENSE.md). Attribution is required; standalone paid asset resale is not permitted. Files outside the license's explicit scope remain free to download but are not licensed for reuse by this notice.
+Game VFX assets have separate project-specific licenses in [Stylized-Game-VFX](https://github.com/gonutyun-sketch/Stylized-Game-VFX). The licenses in this repository do not apply to those projects.
 
 **Painterly Blender assets:** [Morning Blue](01-MorningBlue/LICENSE.md), [Strawberry Jam](02-StrawberryJam/LICENSE.md), and [Candlelight](03-Candlelight/LICENSE.md) permit personal and commercial use, modification, and free redistribution of the creator's listed original contributions with attribution; standalone paid resale is prohibited. These native Blender assets are not tested Unity packages. Packed resources have not been independently inspected, and third-party or unverified content, PDF guides, preview images and rendered videos are excluded from these three asset licenses.
 
