@@ -50,6 +50,16 @@ Follow a moving flame from its shape keys to the highlights on amber glass, then
 
 [English PDF guide](03-Candlelight/Candlelight_Guide.pdf) · [Project notes](03-Candlelight/)
 
+### 04 — Mystic Potions · Painterly Fantasy Collection
+
+<img src="04-MysticPotions/Preview.jpg" width="300" alt="Five painterly potion bottles in red, blue, green, pale blue and purple">
+
+**Free Blender asset · Personal and commercial use with attribution.** [Editable Blender scene](04-MysticPotions/MysticPotions.blend) · [License and scope](04-MysticPotions/LICENSE.md).
+
+Five potions with real glass thickness, Geometry Nodes liquids, damped-spring slosh and object-space painterly strokes, built entirely with Blender Python. This is a Blender cinematic artwork, not a game asset; it has not been tested in Unity or any other game engine.
+
+[English PDF guide](04-MysticPotions/MysticPotions_Guide.pdf) · [Guide (EN)](04-MysticPotions/Guide_EN.md) · [가이드 (KO)](04-MysticPotions/Guide_KO.md) · [Project files](04-MysticPotions/)
+
 ## Game VFX — separate repository
 
 Arcane Shield and Reality Fracture have moved to [Stylized-Game-VFX](https://github.com/gonutyun-sketch/Stylized-Game-VFX). See each project's license for the exact scope and reuse terms.
@@ -99,7 +109,7 @@ AI assists with Blender scripting, shader development, artwork refinement, and t
 
 Game VFX assets have separate project-specific licenses in [Stylized-Game-VFX](https://github.com/gonutyun-sketch/Stylized-Game-VFX). The licenses in this repository do not apply to those projects.
 
-**Painterly Blender assets:** [Morning Blue](01-MorningBlue/LICENSE.md), [Strawberry Jam](02-StrawberryJam/LICENSE.md), and [Candlelight](03-Candlelight/LICENSE.md) permit personal and commercial use, modification, and free redistribution of the creator's listed original contributions with attribution; standalone paid resale is prohibited. These native Blender assets are not tested Unity packages. Packed resources have not been independently inspected, and third-party or unverified content, PDF guides, preview images and rendered videos are excluded from these three asset licenses.
+**Painterly Blender assets:** [Morning Blue](01-MorningBlue/LICENSE.md), [Strawberry Jam](02-StrawberryJam/LICENSE.md), [Candlelight](03-Candlelight/LICENSE.md), and [Mystic Potions](04-MysticPotions/LICENSE.md) permit personal and commercial use, modification, and free redistribution of the creator's listed original contributions with attribution; standalone paid resale is prohibited. These native Blender assets are not tested Unity packages. Packed resources have not been independently inspected, and third-party or unverified content, PDF guides, preview images and rendered videos are excluded from these four asset licenses. The Mystic Potions build scripts in `04-MysticPotions/Source/` are licensed separately under GPL-3.0-or-later.
 
 Other unlicensed files retain their existing terms: public access does not by itself grant permission to reuse or redistribute them.
 
