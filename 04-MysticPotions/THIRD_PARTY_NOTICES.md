@@ -7,7 +7,7 @@ The third-party items below were used as **tools only**.
 | Item | How it was used | License / terms | Redistributed here? |
 | --- | --- | --- | --- |
 | Blender 5.2.2 LTS (Blender Foundation) | Modelling, shading, animation, EEVEE rendering, viewport capture, and saving the `.blend` | GNU GPL (see Blender's bundled `copyright.txt` and `license/`). Blender's license notice applies to the program. | No |
-| FFmpeg libraries inside Blender | H.264 encoding of `MysticPotions.mp4` through Blender's video output | LGPL/GPL, as distributed with Blender (`license/license.md` in the Blender install) | No |
+| FFmpeg libraries inside Blender | H.264 encoding of the process video (not published in this folder) through Blender's video output | LGPL/GPL, as distributed with Blender (`license/license.md` in the Blender install) | No |
 | Python standard library (Python 3.15) | `Source/mp4_tool.py`, `Source/strip_metadata.py`, and building the PDF guide | PSF License | No |
 | NumPy (bundled with Blender) | Image compositing in helper scripts run inside Blender | BSD-3-Clause | No |
 | Microsoft Edge (headless) | Printing the HTML guide to PDF | Microsoft software license | No |

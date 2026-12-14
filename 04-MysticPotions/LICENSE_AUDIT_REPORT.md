@@ -18,7 +18,7 @@ This is a technical provenance check made by the project's AI assistant. It is *
 | External libraries | PASS |
 | Images, textures, HDRIs | PASS |
 | Fonts | PASS |
-| Video (`MysticPotions.mp4`) | PASS |
+| Video (process video; audited, not published in this folder) | PASS |
 | Guides (MD and PDF) and screenshots | PASS |
 | AI-assisted content: service terms | REVIEW REQUIRED (account-specific terms) |
 | AI-assisted content: third-party resemblance | PASS (no known source copied) |

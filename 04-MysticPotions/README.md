@@ -19,7 +19,6 @@ Five potions — Vitality, Mana, Venom, Frost and Arcane — built entirely with
 | File | Description |
 | --- | --- |
 | [MysticPotions.blend](MysticPotions.blend) | Editable scene, Blender 5.2 LTS, EEVEE. No external files needed. |
-| [MysticPotions.mp4](MysticPotions.mp4) | 20 s process video: 540 × 960, 60 fps, H.264, silent, loops. Native render resolution (not upscaled). |
 | [MysticPotions_Guide.pdf](MysticPotions_Guide.pdf) | English production guide (PDF) |
 | [Guide_EN.md](Guide_EN.md) · [Guide_KO.md](Guide_KO.md) | Production guide in English and Korean |
 | [Source/](Source/) | Python scripts that build, render and check the scene (GPL-3.0-or-later) |

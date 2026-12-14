@@ -23,7 +23,7 @@ The `.blend` contains no images, textures, fonts or linked libraries. All geomet
 **Not covered.** The following are not covered by this notice:
 - this project's guides (`Guide_EN.md`, `Guide_KO.md`, `MysticPotions_Guide.pdf`);
 - preview and screenshot images (`Preview.jpg`, `Screenshots/`);
-- the rendered video (`MysticPotions.mp4`);
+- the rendered process video (not published in this folder);
 - the reports and any other unlisted files.
 
 Screenshots of the Blender interface show Blender itself, which belongs to its own rights holders.

@@ -3,7 +3,9 @@
 Date: 2026-12-14
 Environment: Windows 10, NVIDIA GTX 1660 SUPER 6 GB, Blender 5.2.2 LTS (EEVEE)
 
-## 1. Video — `MysticPotions.mp4`
+## 1. Video — process video (not published in this folder)
+
+The 20 s process video was rendered and checked as described below. It is kept locally by the creator and is not part of this GitHub folder.
 
 Checked with `Source/mp4_tool.py inspect` and `Source/frame_metrics.py` on the source frames.
 
