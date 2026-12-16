@@ -60,6 +60,14 @@ Five potions with real glass thickness, Geometry Nodes liquids, damped-spring sl
 
 [English PDF guide](04-MysticPotions/MysticPotions_Guide.pdf) · [Guide (EN)](04-MysticPotions/Guide_EN.md) · [가이드 (KO)](04-MysticPotions/Guide_KO.md) · [Project files](04-MysticPotions/)
 
+### 05 — The Painted Singularity · Black Hole
+
+<img src="05-ThePaintedSingularity/Preview.jpg" width="300" alt="An orange wireframe sphere and curved disk above their painted counterparts">
+
+Compare the Blender control mesh with the finished impasto animation. The disk carries its pigment and raised brush marks together as the light bends around the shadow.
+
+[Watch the 10-second film](05-ThePaintedSingularity/PaintedSingularity.mp4) · [Blender files and setup](05-ThePaintedSingularity/)
+
 ## Game VFX — separate repository
 
 Arcane Shield and Reality Fracture have moved to [Stylized-Game-VFX](https://github.com/gonutyun-sketch/Stylized-Game-VFX). See each project's license for the exact scope and reuse terms.
